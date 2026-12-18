@@ -62,3 +62,22 @@
     @apply bg-background text-foreground font-sans;
   }
 }
+
+@media print {
+  @page {
+    size: letter;
+    margin: 0;
+  }
+  html {
+    zoom: 0.82;
+  }
+  .resume-columns {
+    grid-template-columns: 260px 1fr;
+  }
+  html,
+  body {
+    background: var(--card);
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

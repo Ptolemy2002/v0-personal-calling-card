@@ -23,7 +23,7 @@ function BulletList({ items }: { items: string[] }) {
 
 export function Sidebar() {
   return (
-    <aside className="flex flex-col gap-6 px-5 pb-8 pt-6 sm:px-8 md:border-r">
+    <aside className="flex flex-col gap-6 px-5 pb-8 pt-6 sm:px-8 md:border-r print:border-r">
       <section>
         <SectionTitle>Education</SectionTitle>
         <BulletList items={profile.education} />

@@ -2,6 +2,7 @@ export const profile = {
   name: 'Ptolemy Henson',
   title: 'AI Developer & Trainer',
   photo: null as string | null,
+  resumePdf: '/resume.pdf',
   contact: [
     { label: 'tel', text: '317.970.3804', href: 'tel:+13179703804' },
     { label: 'mail', text: 'ptolemy@ptolemyhenson.com', href: 'mailto:ptolemy@ptolemyhenson.com' },
